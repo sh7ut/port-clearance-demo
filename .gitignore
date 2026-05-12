@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+uv.lock
+*.egg-info/
+dist/
+build/
+.ruff_cache/
+.claude/
