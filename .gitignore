@@ -8,3 +8,5 @@ dist/
 build/
 .ruff_cache/
 .claude/
+.DS_store
+data/.DS_store
